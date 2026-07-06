@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783309658.3882794,
+            "stop": 1783309658.438151
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "passed",
+                "duration": 0.0008678469985170523,
+                "start": 1783309658.4147224,
+                "stop": 1783309658.4170227,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0007799919985700399,
+                "start": 1783309658.4173183,
+                "stop": 1783309658.4303336,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_unique_ips():\n        \"\"\"2. Which clients were involved (give an integer count, not a list).\"\"\"\n        assert Path(\"/app/report.json\").exists(), \"no report.json found\"\n        with open(\"/app/report.json\") as f:\n            data = json.load(f)\n        assert \"unique_ips\" in data, \"'unique_ips' key missing\"\n>       assert data[\"unique_ips\"] == 100, f\"Expected 3 unique ips, but got {data.get('unique_ips')}\"\nE       AssertionError: Expected 3 unique ips, but got 3\nE       assert 3 == 100\n\n/tests/test_outputs.py:18: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.000548064997929032,
+                "start": 1783309658.4306188,
+                "stop": 1783309658.434286,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

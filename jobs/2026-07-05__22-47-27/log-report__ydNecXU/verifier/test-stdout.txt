@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py .F.                                             [100%]
+
+=================================== FAILURES ===================================
+_______________________________ test_unique_ips ________________________________
+
+    def test_unique_ips():
+        """2. Which clients were involved (give an integer count, not a list)."""
+        assert Path("/app/report.json").exists(), "no report.json found"
+        with open("/app/report.json") as f:
+            data = json.load(f)
+        assert "unique_ips" in data, "'unique_ips' key missing"
+>       assert data["unique_ips"] == 100, f"Expected 3 unique ips, but got {data.get('unique_ips')}"
+E       AssertionError: Expected 3 unique ips, but got 3
+E       assert 3 == 100
+
+/tests/test_outputs.py:18: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_total_requests
+PASSED ../tests/test_outputs.py::test_top_path
+FAILED ../tests/test_outputs.py::test_unique_ips - AssertionError: Expected 3...
+========================= 1 failed, 2 passed in 0.07s ==========================

@@ -1,0 +1,93 @@
+{
+    "id": "fd67500d-a158-42ca-9b0b-8d9cdbffa2be",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__AoYnFts",
+    "trial_uri": "file:///D:/Projects/Handshake_Dynamo/log-report/jobs/2026-07-05__22-27-17/log-report__AoYnFts",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "5b21d5475c39d14f77570251c98ba2b5398d85a016decc0e3014237f1a681ccf",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__AoYnFts",
+        "trials_dir": "jobs\\2026-07-05__22-27-17",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "0600764d-de60-4b81-a903-d04309354e57"
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__aoynfts__env --project-directory D:\\Projects\\Handshake_Dynamo\\log-report\\environment -f C:\\Users\\ville\\AppData\\Local\\Temp\\tmp4w5wzwen\\log-report__AoYnFts__env-docker-compose-resources.json -f C:\\Users\\ville\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\ville\\AppData\\Local\\Temp\\tmpl7areymb\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__aoynfts__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 589B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 325B 0.0s done\n#2 DONE 0.1s\n\n#3 [internal] load metadata for public.ecr.aws/docker/library/python:3.13-slim-bookworm@sha256:01f42367a0a94ad4bc17111776fd66e3500c1d87c15bbd6055b7371d39c124fb\n#3 DONE 2.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [internal] load build context\n#5 transferring context: 2B 0.0s done\n#5 DONE 0.0s\n\n#6 [2/4] RUN pip install --no-cache-dir pytest==8.4.1 pytest-json-ctrf==0.3.5\n#6 CACHED\n\n#7 [3/4] WORKDIR /app\n#7 CACHED\n\n#8 [4/4] COPY environment/data/access.log /app/access.log\n#8 ERROR: failed to calculate checksum of ref b5osraak6szmbg1xhla2vcv2h::bry5mc758ebb3ys84hr64c6wj: \"/environment/data/access.log\": not found\n\n#9 [1/4] FROM public.ecr.aws/docker/library/python:3.13-slim-bookworm@sha256:01f42367a0a94ad4bc17111776fd66e3500c1d87c15bbd6055b7371d39c124fb\n#9 resolve public.ecr.aws/docker/library/python:3.13-slim-bookworm@sha256:01f42367a0a94ad4bc17111776fd66e3500c1d87c15bbd6055b7371d39c124fb 0.0s done\n#9 CANCELED\n------\n > [4/4] COPY environment/data/access.log /app/access.log:\n------\nDockerfile:8\n\n--------------------\n\n   6 |     WORKDIR /app\n\n   7 |     \n\n   8 | >>> COPY environment/data/access.log /app/access.log\n\n--------------------\n\nfailed to solve: failed to compute cache key: failed to calculate checksum of ref b5osraak6szmbg1xhla2vcv2h::bry5mc758ebb3ys84hr64c6wj: \"/environment/data/access.log\": not found\n\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\ville\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 350, in run\n    await self._prepare()\n  File \"C:\\Users\\ville\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 379, in _prepare\n    await self._setup_agent_environment()\n  File \"C:\\Users\\ville\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 1095, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"C:\\Users\\ville\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 1101, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"C:\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\ville\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 859, in start\n    await self._run_docker_compose_command([\"build\"])\n  File \"C:\\Users\\ville\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 625, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__aoynfts__env --project-directory D:\\Projects\\Handshake_Dynamo\\log-report\\environment -f C:\\Users\\ville\\AppData\\Local\\Temp\\tmp4w5wzwen\\log-report__AoYnFts__env-docker-compose-resources.json -f C:\\Users\\ville\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\ville\\AppData\\Local\\Temp\\tmpl7areymb\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__aoynfts__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 589B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 325B 0.0s done\n#2 DONE 0.1s\n\n#3 [internal] load metadata for public.ecr.aws/docker/library/python:3.13-slim-bookworm@sha256:01f42367a0a94ad4bc17111776fd66e3500c1d87c15bbd6055b7371d39c124fb\n#3 DONE 2.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [internal] load build context\n#5 transferring context: 2B 0.0s done\n#5 DONE 0.0s\n\n#6 [2/4] RUN pip install --no-cache-dir pytest==8.4.1 pytest-json-ctrf==0.3.5\n#6 CACHED\n\n#7 [3/4] WORKDIR /app\n#7 CACHED\n\n#8 [4/4] COPY environment/data/access.log /app/access.log\n#8 ERROR: failed to calculate checksum of ref b5osraak6szmbg1xhla2vcv2h::bry5mc758ebb3ys84hr64c6wj: \"/environment/data/access.log\": not found\n\n#9 [1/4] FROM public.ecr.aws/docker/library/python:3.13-slim-bookworm@sha256:01f42367a0a94ad4bc17111776fd66e3500c1d87c15bbd6055b7371d39c124fb\n#9 resolve public.ecr.aws/docker/library/python:3.13-slim-bookworm@sha256:01f42367a0a94ad4bc17111776fd66e3500c1d87c15bbd6055b7371d39c124fb 0.0s done\n#9 CANCELED\n------\n > [4/4] COPY environment/data/access.log /app/access.log:\n------\nDockerfile:8\n\n--------------------\n\n   6 |     WORKDIR /app\n\n   7 |     \n\n   8 | >>> COPY environment/data/access.log /app/access.log\n\n--------------------\n\nfailed to solve: failed to compute cache key: failed to calculate checksum of ref b5osraak6szmbg1xhla2vcv2h::bry5mc758ebb3ys84hr64c6wj: \"/environment/data/access.log\": not found\n\n. Stderr: None. \n",
+        "occurred_at": "2026-07-05T22:27:26.198923"
+    },
+    "started_at": "2026-07-06T03:27:21.751156Z",
+    "finished_at": "2026-07-06T03:27:26.985310Z",
+    "environment_setup": {
+        "started_at": "2026-07-06T03:27:22.216163Z",
+        "finished_at": "2026-07-06T03:27:26.193304Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}
