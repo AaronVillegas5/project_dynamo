@@ -15,7 +15,7 @@ def test_unique_ips():
     with open("/app/report.json") as f:
         data = json.load(f)
     assert "unique_ips" in data, "'unique_ips' key missing"
-    assert data["unique_ips"] == 100, f"Expected 3 unique ips, but got {data.get('unique_ips')}"
+    assert data["unique_ips"] == 3, f"Expected 3 unique ips, but got {data.get('unique_ips')}"
 def test_top_path():
     "3. Which page was the most popular (Return the path that had the most visits, top 1)."
     assert Path("/app/report.json").exists(), "no report.json found"
